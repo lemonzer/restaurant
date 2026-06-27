@@ -1,0 +1,47 @@
+body {
+  background-color: rgb(250, 222, 162);
+}
+
+nav {
+  overflow: hidden;
+  border: 1px solid #ccc;
+  background-color: #f1f1f1;
+}
+
+nav button {
+  background-color: inherit;
+  float: left;
+  border: none;
+  outline: none;
+  cursor: pointer;
+  padding: 14px 16px;
+  transition: 0.3s;
+}
+
+/* Change background color of buttons on hover */
+nav button:hover {
+  background-color: #ddd;
+}
+
+/* Create an active/current tablink class */
+nav button.active {
+  background-color: #ccc;
+}
+
+/* Style the tab content */
+nav content {
+  display: none;
+  padding: 6px 12px;
+  border: 1px solid #ccc;
+  border-top: none;
+}
+
+.restaurant {
+  width: 70%;
+  height: auto;
+}
+
+.food {
+  width: 20%;
+  height: auto;
+}
